@@ -1,0 +1,8 @@
+# 只提交 demo 相关文件，忽略其他所有内容
+*
+!.gitignore
+!demo/
+!demo/**
+!demo_server.py
+!demo_350690/
+!demo_350690/**

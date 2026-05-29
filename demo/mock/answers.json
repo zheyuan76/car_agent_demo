@@ -1,0 +1,60 @@
+{
+  "answers": {
+    "奥迪q3摇控器电池型号": {
+      "query": "奥迪q3摇控器电池型号",
+      "title": "奥迪Q3钥匙电池型号及更换方法",
+      "tldr": "奥迪Q3遥控钥匙使用CR2032纽扣电池（3V、20mm直径、3.2mm厚度），容量200mAh，正常使用寿命1-5年。",
+      "sections": [
+        {
+          "heading": "电池规格",
+          "body": "型号为CR2032，电压3V，直径20mm，厚度3.2mm，容量200mAh。建议选择索尼、松下等品牌保证质量。",
+          "image": {
+            "url": "http://img1.bitautoimg.com/autoalbum/files/20160222/672/17012567291181_4667056_22.JPG",
+            "alt": "奥迪Q3遥控钥匙",
+            "caption": "奥迪Q3遥控钥匙整体外观"
+          }
+        },
+        {
+          "heading": "更换步骤",
+          "body": "① 拔出机械钥匙 → ② 用硬币撬开钥匙外壳 → ③ 按原方向装入新电池 → ④ 合上外壳。装反可能损坏电路。",
+          "tips": "⚠️旧电池属于有害垃圾，需分类处理",
+          "images": [
+            {
+              "url": "https://youjia-image.cdn.bcebos.com/modelImage/05a565a96b9fe85aa1be2aecc42bb122_unknow_328_91/1746691645932/1a7f029127878de27217e4ccf8cb11da.jpg",
+              "alt": "汽车机械钥匙",
+              "caption": "步骤①：拔出机械钥匙"
+            },
+            {
+              "url": "http://live-cecom-image.bj.bcebos.com/trans_image/f20f633ac647432a57bcd9c3ee43747f.jpg",
+              "alt": "汽车钥匙外壳",
+              "caption": "步骤②：撬开钥匙外壳"
+            }
+          ]
+        },
+        {
+          "heading": "应急启动方法",
+          "body": "电池没电时，先用机械钥匙开门，再将钥匙贴紧启动按钮即可应急启动。4S店更换费用约几十元。",
+          "image": {
+            "url": "http://d00.paixin.com/thumbs/1943535/34966799/staff_1024.jpg",
+            "alt": "汽车启动按钮",
+            "caption": "将钥匙贴紧启动按钮应急启动"
+          }
+        }
+      ],
+      "chips": [
+        "如何判断钥匙电池快没电了",
+        "非原厂电池会影响使用吗",
+        "钥匙外壳撬不开怎么办"
+      ]
+    }
+  },
+  "fallback_answer": {
+    "title": "这个问题我还在学习中",
+    "tldr": "暂时没找到完全匹配的答案，试试换个说法。",
+    "sections": [],
+    "chips": [
+      "换个说法再问一次",
+      "常见用车故障有哪些"
+    ]
+  }
+}
